@@ -1,0 +1,19 @@
+package com.carmapilo.imagestorage.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.time.LocalDateTime;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class ImageResponse {
+    private Long id;
+    private String fileName;
+    private String imageUrl;
+    private Long fileSize;
+    private String contentType;
+    private LocalDateTime uploadedAt;
+}
